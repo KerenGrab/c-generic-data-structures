@@ -1,0 +1,8 @@
+Planets
+Earth,100.0,200.0,300.0
+Mars,400.0,500.0,600.0
+Jerries
+J001,C-137,Earth,70
+	Height:175
+J002,C-200,Mars,40
+	Height:165

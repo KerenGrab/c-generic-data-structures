@@ -1,0 +1,26 @@
+# IDE files
+.idea/
+
+# Build directories
+cmake-build-*/
+build/
+
+# Compiled files
+*.o
+*.out
+*.exe
+/JerryBoree
+
+# Archives
+*.zip
+
+# Temporary files
+*.log
+*~
+
+# Original course materials and local documentation
+/HOW_TO_RUN.txt
+/ReadMe.txt
+/configuration_file.txt
+/only_input.txt
+/only_output.txt
